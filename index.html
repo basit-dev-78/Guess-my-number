@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guess My Number</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <button onclick="resetGame()">Again!</button>
+    <span>(Between 1 and 20)</span>
+    <button onclick="toggleLeaderboard()">Leaderboard</button>
+</header>
+
+<h1>Guess My Number!</h1>
+<div class="line"></div>
+<div class="number">?</div>
+
+<div class="main">
+    <div class="left">
+        <input type="number" id="guess">
+        <button class="check-btn" onclick="checkGuess()">Check!</button>
+    </div>
+
+    <div class="right">
+        <p class="message">Start guessing...</p>
+        <p>💯 Score: <span class="score">20</span></p>
+        <p>🏅 Highscore: <span class="highscore">0</span></p>
+    </div>
+</div>
+
+<!-- Leaderboard Overlay -->
+<div class="leaderboard-container">
+    <div class="overlay" onclick="toggleLeaderboard()" id="overlay"></div>
+
+    <div class="leaderboard" id="leaderboard">
+        <h2>🏆 Leaderboard</h2>
+        <ul id="leaderList"></ul>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
